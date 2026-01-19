@@ -1,0 +1,21 @@
+@import "./reset.css";
+@import "./variables.css";
+@import url("https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0");
+@import "./themes/dark.css";
+@import "./themes/light.css";
+
+/* Home page */
+@import "./components/searchForm.css";
+@import "./components/themeSwitcher.css";
+@import "./components/header.css";
+@import "./components/languages.css";
+@import "./components/city.css";
+@import "./components/menu.css";
+
+@import "./pages/home.css";
+
+@media (max-width: 300px) {
+  html {
+    font-size: 14px;
+  }
+}

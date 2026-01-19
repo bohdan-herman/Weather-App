@@ -1,0 +1,30 @@
+.language__container {
+  border: 0.125rem solid var(--black);
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  border-radius: 2rem;
+  gap: 1rem;
+  padding: 0.5rem 1rem;
+}
+
+.language__container button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.5s;
+  color: var(--black);
+}
+
+.language__container button:hover {
+  scale: 1.1;
+}
+.language__container button:active {
+  scale: 0.9;
+}
+
+@media (max-width: 480px) {
+  .language__container {
+    flex-direction: column;
+  }
+}

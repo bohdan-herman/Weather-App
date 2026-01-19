@@ -1,0 +1,53 @@
+export const langs = {
+  cz: {
+    "[data-js-city-search-input]": "Hledat město",
+    "[data-js-city-search-button]": "Hledat",
+    "[data-js-form-field-error-1]": "Zadejte město",
+    "[data-js-form-field-error-2]": "Minimální délka je 3",
+    "[data-js-form-field-error-3]": "Neplatný vstup",
+    "[data-js-temperature]": "Teplota:",
+    "[data-js-humidity]": "Vlhkost:",
+    "[data-js-wind]": "Vítr:",
+    "[data-js-pressure]": "Tlak:",
+    "[data-js-save-city]": "Uložit město",
+  },
+
+  en: {
+    "[data-js-city-search-input]": "Search town",
+    "[data-js-city-search-button]": "Search",
+    "[data-js-form-field-error-1]": "Enter city",
+    "[data-js-form-field-error-2]": "Min length is 3",
+    "[data-js-form-field-error-3]": "Invalid input",
+    "[data-js-temperature]": "Temperature:",
+    "[data-js-humidity]": "Humidity:",
+    "[data-js-wind]": "Wind:",
+    "[data-js-pressure]": "Pressure:",
+    "[data-js-save-city]": "Save city",
+  },
+
+  ru: {
+    "[data-js-city-search-input]": "Поиск города",
+    "[data-js-city-search-button]": "Поиск",
+    "[data-js-form-field-error-1]": "Введите город",
+    "[data-js-form-field-error-2]": "Минимальная длина — 3",
+    "[data-js-form-field-error-3]": "Неверный ввод",
+    "[data-js-temperature]": "Температура:",
+    "[data-js-humidity]": "Влажность:",
+    "[data-js-wind]": "Ветер:",
+    "[data-js-pressure]": "Давление:",
+    "[data-js-save-city]": "Сохранить город",
+  },
+
+  ua: {
+    "[data-js-city-search-input]": "Пошук міста",
+    "[data-js-city-search-button]": "Пошук",
+    "[data-js-form-field-error-1]": "Введіть місто",
+    "[data-js-form-field-error-2]": "Мінімальна довжина — 3",
+    "[data-js-form-field-error-3]": "Невірне введення",
+    "[data-js-temperature]": "Температура:",
+    "[data-js-humidity]": "Вологість:",
+    "[data-js-wind]": "Вітер:",
+    "[data-js-pressure]": "Тиск:",
+    "[data-js-save-city]": "Зберегти мiсто",
+  },
+};

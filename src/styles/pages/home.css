@@ -1,0 +1,22 @@
+.home__container {
+  height: 100%;
+  display: grid;
+  grid-template-rows: auto 1fr;
+}
+
+.home__container header {
+  padding: 1rem;
+  width: 100%;
+  background-color: var(--white);
+}
+
+.home__container main {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+  background-color: var(--white);
+  gap: 3rem;
+}

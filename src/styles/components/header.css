@@ -1,0 +1,13 @@
+.header__container {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  background-color: var(--white);
+  flex-wrap: wrap;
+  gap: var(--gap);
+}
+
+.header__container .buttons__container {
+  display: flex;
+  gap: 1rem;
+}

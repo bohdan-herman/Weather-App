@@ -1,0 +1,78 @@
+.searchForm__container {
+  width: 100%;
+  max-width: 31.25rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: var(--white);
+  gap: 1rem;
+}
+
+.city-search {
+  font-family: var(--font-family);
+  display: flex;
+  gap: var(--gap);
+  width: 100%;
+}
+
+.city-search input {
+  flex: 1 1 25rem;
+  min-width: 0;
+  /* flex: 1 1 auto;  */
+  font-size: var(--font-size);
+  padding: var(--searchForm-padding);
+  border-radius: var(--border-radius);
+  border: 0.25rem solid var(--black);
+  text-align: center;
+  background-color: var(--white);
+  color: var(--black);
+}
+
+.city-search input::placeholder {
+  color: var(--black);
+}
+
+.city-search button {
+  flex: 0 0 6rem;
+  /* flex: 0 0 auto; */
+  font-size: var(--font-size);
+  padding: var(--searchForm-padding);
+  border-radius: var(--border-radius);
+  background: var(--black);
+  color: var(--white);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: var(--transition);
+  color: var(--white);
+}
+
+.city-search button:hover {
+  flex: 0 0 8rem;
+  /* transform: scale(1.1); */
+}
+
+.city-search button:active {
+  transform: scale(0.9);
+}
+
+.field__errors {
+  font-size: 1.25rem;
+  color: var(--black);
+}
+
+@media (max-width: 480px) {
+  .city-search {
+    flex-direction: column;
+  }
+  .city-search input {
+    flex: 1 1 100%;
+  }
+
+  .city-search button {
+    flex: 1 1 100%;
+  }
+  .city-search button:hover {
+    flex: 1 1 100%;
+  }
+}

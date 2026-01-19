@@ -1,0 +1,30 @@
+.switcher__container {
+  border: 0.125rem solid var(--black);
+  display: flex;
+  align-items: center;
+  border-radius: 2rem;
+  gap: 1rem;
+  padding: 0.5rem 1rem;
+}
+
+.switcher__container button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.5s;
+  color: var(--black);
+}
+
+.switcher__container button:hover {
+  scale: 1.1;
+}
+.switcher__container button:active {
+  scale: 0.9;
+}
+
+@media (max-width: 480px) {
+  .switcher__container {
+    flex-direction: column;
+    justify-content: center;
+  }
+}
